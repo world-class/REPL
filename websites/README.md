@@ -590,6 +590,7 @@ _"Disposable email addressing, also known as DEA or dark mail, refers to an appr
 - [10FastFingers](https://10fastfingers.com) - _"Test & Improve your Typing Speed with our free Typing Games."_
 - [Keybr](https://keybr.com) - _"Typing Lessons. Take typing speed test, practice your touch typing skills, learn to type faster and with fewer errors with this free online typing tutor."_
 - [Typing.io](https://typing.io) - _"Typing.io is a typing tutor/trainer for programmers. Typing.io's lessons are based on open source code, allow you to practice typing the key sequences that appear in real code."_
+- [TypingTest.one](https://typingtest.one/) - _"Free typing test, lessons and practice drills that target the keys you miss most."_
 
 ## Variety
 
