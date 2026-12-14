@@ -191,6 +191,7 @@ The Open University."_
 
 - [HackerEarth](https://www.hackerearth.com/practice/algorithms/sorting/bubble-sort/visualize/) - Visualize sorting algorithms, step by step.
 - [VisuAlgo](https://visualgo.net/en) - Visualising data structures and algorithms through animation.
+- [SortingAlgo](https://sortingalgo.com/) - Nine sorting algorithms played step by step, with the running pseudocode line highlighted and a caption for each step. A race page runs several sorts on the same array.
 
 ### Articles
 
