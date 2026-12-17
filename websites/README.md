@@ -649,4 +649,5 @@ _"Disposable email addressing, also known as DEA or dark mail, refers to an appr
 - [Lighthouse](https://developers.google.com/web/tools/lighthouse/) - _"Lighthouse is an open-source, automated tool for improving the quality of web pages."_
 - [Nu HTML Checker](https://validator.w3.org/nu/) - _"This tool is an ongoing experiment in better HTML checking [...]"_
 - [Real Favicon Generator](https://realfavicongenerator.net) - _"Favicon Generator. For real."_
+- [SpokesX Video Bitrate & File Size Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) - _"Free browser video bitrate & file size calculator: model BPP, MB/MiB, H.264/VP9/AV1, 6-platform re-encode & web LCP, and export CSV/JSON/MD."_ Free, no login or upload.
 - [Type Scale](https://type-scale.com/) - _"A visual calculator."_ Deals with font scales.
