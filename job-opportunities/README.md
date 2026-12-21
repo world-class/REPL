@@ -44,6 +44,7 @@
 - [Remote](https://remote.com/)
 - [We Work Remotely](https://weworkremotely.com/)
 - [Jobs in JavaScript](https://jobsinjs.com/remote-javascript-jobs/) - Remote JavaScript, TypeScript and Node.js roles, updated daily.
+- [Jobs Every Hour](https://jobseveryhour.com/remote/) - Remote jobs read from employers' own careers pages, no account needed.
 
 ## Freelancing
 
