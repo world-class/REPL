@@ -570,6 +570,7 @@ _"Disposable email addressing, also known as DEA or dark mail, refers to an appr
 
 ### SQL
 
+- [Koddo SQL Playground](https://koddo.ru/playground/sql) - Practise PostgreSQL on a ready-made shop database (`customers`, `products`, `orders`) that runs entirely in the browser through PGlite, so there is nothing to install and no account is required. The interface is in Russian.
 - [SQL Zoo](https://sqlzoo.net) - _"Learn SQL using: SQL Server, Oracle, MySQL, DB2, and PostgreSQL."_
 
 ### TypeScript
