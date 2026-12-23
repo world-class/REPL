@@ -464,6 +464,7 @@ _"Disposable email addressing, also known as DEA or dark mail, refers to an appr
 
 ### Interview preparation
 
+- [FrontendAtlas JavaScript Interview Questions](https://frontendatlas.com/javascript/interview-questions) - 41 JavaScript questions with short written answers, covering closures, async/await, the event loop, output tracing, the DOM and browser security. Free to read; many of the coding challenges it links to are paid.
 - [Interview Cake](https://www.interviewcake.com) - Check out their paid course/coaching too! - _"Free practice programming interview questions. Interview Cake helps you prep for interviews to land offers at companies like Google and Facebook."_
 
 #### Books
