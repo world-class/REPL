@@ -429,6 +429,7 @@ _"Disposable email addressing, also known as DEA or dark mail, refers to an appr
 
 ### App monitoring
 
+- [12happy](https://www.12hpy.com/) - Uptime checks and a status page for a site or API you have built. The free plan has 50 monitors checked every 5 minutes, and no card is needed.
 - :heavy_dollar_sign: [Datadog](https://www.datadoghq.com) - _"Modern monitoring & analytics. See inside any stack, any app, at any scale, anywhere."_
 - :heavy_dollar_sign: [Dynatrace](https://www.dynatrace.com/solutions/application-monitoring) - _"Dynatrace application monitoring provides all performance metrics in real time and detects and diagnoses problems automatically."_
 - [Uptime Robot](https://uptimerobot.com) - _"Downtime Happens. Get Notified! 50 Monitors, Checked Every 5 Minutes, Totally Free!"_
