@@ -357,6 +357,7 @@
   - [PDFEscape](https://www.pdfescape.com) - Intuitive. Limited to 10MB filesize.
   - [ArabPDF](https://arabpdf.com) - Free, no account. Merge, split, compress and convert; handles Arabic text
   - [Sejda](https://www.sejda.com/pdf-editor) - Slow. Good for basic editing
+  - [PDF Fan OCR](https://pdf.fan/ocr-pdf/) - Add a searchable text layer to scanned lecture handouts in your browser.
 
 ### PDF viewers
 
