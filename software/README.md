@@ -420,6 +420,7 @@
 - :cloud: [meistertask](https://www.meistertask.com) - _The most intuitive project and task management tool on the web._
 - :cloud: [Pearltrees](https://www.pearltrees.com) - _"Pearltrees refers to itself as "a place for your interests". Functionally the product is a visual and collaborative curation tool that allows users to organize, explore and share any URL they find online as well as to upload personal photos, files and notes."_ ([from Wikipedia](https://en.wikipedia.org/wiki/Pearltrees))
 - :cloud: [Pocket](https://getpocket.com) - _"Pocket, previously known as Read It Later, is an application and web service for managing a reading list of articles from the Internet."_ ([from Wikipedia](https://en.wikipedia.org/wiki/Pocket_%28service%29))
+- :cloud: [Taskade](https://www.taskade.com) - _Workspace for projects, AI agents and automations._
 - :cloud: [TickTick](https://ticktick.com) - _Capture ideas, organize to-dos, and make the most of your life._
 - :star: [Todo.txt](http://todotxt.org) - (_operating system agnostic_, Android, iOS, CLI) _"If you have a file called todo.txt on your computer right now, you're in the right place. So many power users try dozens of complicated todo list software applications, only to go right back to their trusty todo.txt file."_
 - :cloud: [Todoist](https://todoist.com) - _Todoist lets you keep track of everything in one place, so you can get it all done and enjoy more peace of mind along the way._
