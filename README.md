@@ -8,7 +8,7 @@
 
 A twist on the use of **REPL**, which stands for _read–eval–print loop_ in computer programming. This repository aims to become a central place to share resources that other learners have found useful, especially in the context of studying a [BSc Computer Science offered by Goldsmiths, University of London](https://london.ac.uk/courses/computer-science) :school:.
 
----
+
 
 # Current week
 
