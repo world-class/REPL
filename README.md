@@ -797,4 +797,4 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ---
 
-[![Sparkline](https://stars.medv.io/world-class/REPL.svg)](https://stars.medv.io/world-class/REPL)
+[![Star history](https://api.star-history.com/svg?repos=world-class/REPL&type=Date)](https://star-history.com/#world-class/REPL&Date)
